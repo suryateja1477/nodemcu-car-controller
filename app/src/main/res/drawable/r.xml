@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <!-- Grey chevron on the right -->
+    <path
+        android:fillColor="#8B939B"
+        android:pathData="M 85,50 L 55,15 L 55,28 L 73,50 L 55,72 L 55,85 Z" />
+    <!-- Blue shaft pointing right -->
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M 15,38 L 15,62 L 55,62 L 67,50 L 55,38 Z" />
+</vector>

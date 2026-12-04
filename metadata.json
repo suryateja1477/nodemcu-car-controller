@@ -1,0 +1,6 @@
+{
+  "name": "NodeMCU Car Controller",
+  "description": "App for controlling a Wi-Fi robot car over a local network.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

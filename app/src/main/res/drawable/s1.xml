@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <!-- Grey concentric stroke ring -->
+    <path
+        android:fillColor="#8B939B"
+        android:pathData="M 50,15 C 30.67,15 15,30.67 15,50 C 15,69.33 30.67,85 50,85 C 69.33,85 85,69.33 85,50 C 85,30.67 69.33,15 50,15 Z M 50,23 C 64.91,23 77,35.09 77,50 C 77,64.91 64.91,77 50,77 C 35.09,77 23,64.91 23,50 C 23,35.09 35.09,23 50,23 Z" />
+    <!-- Blue square inside -->
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M 36,36 H 64 V 64 H 36 Z" />
+</vector>
